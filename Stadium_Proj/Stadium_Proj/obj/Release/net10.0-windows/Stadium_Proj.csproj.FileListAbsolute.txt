@@ -1,0 +1,6 @@
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.Form1.resources
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.csproj.GenerateResource.cache
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.AssemblyInfoInputs.cache
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.AssemblyInfo.cs
+C:\Users\mikha\OneDrive\Desktop\Stadium_Proj\Stadium_Proj\obj\Release\net10.0-windows\Stadium_Proj.csproj.CoreCompileInputs.cache
